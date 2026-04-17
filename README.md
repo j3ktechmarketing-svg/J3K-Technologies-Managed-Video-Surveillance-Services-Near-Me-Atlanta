@@ -10,7 +10,7 @@ Our expert team ensures your surveillance systems are continuously monitored, ma
 
 ## Managed Video Surveillance Services Near Me in Atlanta
 
-Looking for {**managed video surveillance services near me in Atlanta**](https://www.j3ktech.com/location/atlanta/video-surveillance-services-near-me-in-atlanta/)? J3K Technologies offers end-to-end surveillance management to keep your systems running efficiently.
+Looking for [**managed video surveillance services near me in Atlanta**](https://www.j3ktech.com/location/atlanta/video-surveillance-services-near-me-in-atlanta/)? J3K Technologies offers end-to-end surveillance management to keep your systems running efficiently.
 
 We handle monitoring, maintenance, and system optimization so you can focus on your business.
 
